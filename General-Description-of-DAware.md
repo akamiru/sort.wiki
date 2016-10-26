@@ -1,4 +1,3 @@
-# Framework
 Purpose of this page is to give you an overview on how Linear Time Suffix Sorting By Depth Awareness works.
 
 ####We define 2 types of groups:
