@@ -17,19 +17,19 @@ Purpose of this page is to give you an overview on how Linear Time Suffix Sortin
         Inducing the type T part yields only additional type L and S parts
         Flag type L and possibly unique S parts to make them type F
         Rename*
-      Loop starting at the right most S part:
-        If type F:
-          Break out of the loop if it is the left most
-          Skip to the next lower S part
-        If type S:
-          Sort into groups ONLY by their next char** [This is the O(n * log(n)) part]
-          Flag all unique groups as type F as they are now sorted until $
-          For the rest:
-            Rename*
-            Partition each group into type L, T and S by their next char**
-              Inducing the type T part yields only additional type L and S parts
-              Flag type L and possibly unique S parts to make them type F
+        Loop starting at the right most S part:
+          If type F:
+            Break out of the loop if it is the left most
+            Skip to the next lower S part
+          If type S:
+            Sort into groups ONLY by their next char** [This is the O(n * log(n)) part]
+            Flag all unique groups as type F as they are now sorted until $
+            For the rest:
               Rename*
+              Partition each group into type L, T and S by their next char**
+                Inducing the type T part yields only additional type L and S parts
+                Flag type L and possibly unique S parts to make them type F
+                Rename*
     Sort each group from left to right into their final order [This is also O(n * log(n))]
 
 #Notes:
