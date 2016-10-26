@@ -1,5 +1,3 @@
-#Welcome to the sort wiki!
-
 This library includes general purpose sorting routines which are tuned on daware. That doesn't mean they aren't usable for general sorting just that we tests them with daware.
 
 ### Suffix Sorting
