@@ -1,7 +1,4 @@
-This library includes general purpose sorting routines which are tuned on daware. That doesn't mean they aren't usable for general sorting just that we tests them with daware.
-
-### Suffix Sorting
-This library implements a novel suffix sorting algorithm called *sort::suffix::daware()*. It is described in [DAware](https://github.com/akamiru/sort/wiki/General-Description-of-DAware).
+This library includes general purpose sorting routines which are tuned on daware. That doesn't mean they aren't fast for general sorting just that we test them with daware.
 
 ### General Sorting Routines
   - *sort::inplace::quick()* should be used for **slow** value access (e.g. sorting pointers)
