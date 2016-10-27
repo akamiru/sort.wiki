@@ -7,7 +7,6 @@ This library includes general purpose sorting routines which are tuned on daware
     - It copies key and value together before sorting to improve speed
   - *sort::inplace::block()* should be used for **fast** value access (e.g. sorting integers)
     - It is optimized to reduce the number of branch misses
-    - Yet to be implemented see Issue [#4](https://github.com/akamiru/sort/issues/4)
 
 ### Common Interface for General Sorting Routines
   - *[first, last)* is the iterator range to be sorting
