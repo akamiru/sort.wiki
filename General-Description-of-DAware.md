@@ -34,3 +34,4 @@ Purpose of this page is to give you an overview on how Linear Time Suffix Sortin
 #Notes:
   - We can savely flag the ends if we use improved two stage because it has a minimum reduction rate of 2 giving us a free bit.
   - O(n * log(n)) is due to the use of introsort rather than a linear time integer sort.
+  - Inducing mean scan the L/S and check if an element of the current group is before it. It is similar to induce copying but the order isn't final. It's just used to group repeats by their length.
