@@ -1,15 +1,15 @@
 Purpose of this page is to give you an overview on how Linear Time Suffix Sorting By Depth Awareness works.
 
-####We define 2 types of groups:
+###We define 2 types of groups:
  - **F** for suffixes which are sorted until their next smaller (**f**inished / end is **f**lagged)
  - **S** for suffixes *i* **s**maller than suffix *i + depth* (need to be sorted)
 
-####And 3 types of temporary partitions:
+###And 3 types of temporary partitions:
  - **L** for suffixes *i* **l**arger than suffix *i + depth*
  - **T** for suffixes with **t**andem repeats (lead to their own outer group)
  - **U** for suffixes whose next char\*\* has not been tested yet (**u**nkown)
 
-####Pseudo Code:
+###Pseudo Code:
     Initially all groups are by definition type U
     For each group:
       Partition into type L, T and S by their next char**
